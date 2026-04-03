@@ -1,0 +1,28 @@
+# CivicEye AI: The Intelligent Urban Pulse 🏙️
+**Developed by Team Minions (Ajeenkya DY Patil SOE)**
+
+## 🚀 The Vision
+CivicEye AI is a centralized platform that bridges the gap between citizens and municipal authorities. We use Computer Vision and a dynamic Priority Algorithm to ensure civic issues like potholes, garbage, and leakages are resolved based on real-world impact, not just "who complained first."
+
+## 🧠 The Priority Engine
+We don't just list tickets; we rank them. Our system calculates a **Priority Score (S)** using:
+> **S = w₁(PopDen) + w₂(Risk) + w₃(Traffic) + w₄(Prox) + w₅(Age)**
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js + Tailwind CSS (via Lovable)
+- **Backend/DB:** Supabase (PostgreSQL)
+- **Maps:** Leaflet.js / Google Maps API
+- **Version Control:** GitHub (Team Sync)
+
+## 🏗️ How it Works
+1. **Report:** Citizen snaps a photo (Auto-geotagging enabled).
+2. **Classify:** AI identifies the issue type (e.g., "Pothole").
+3. **Prioritize:** Algorithm assigns a score based on location data (proximity to hospitals, traffic density).
+4. **Route:** Ticket is auto-assigned to the correct department dashboard.
+5. **Verify:** Official uploads "Fixed" photo for AI verification.
+
+## 👥 Meet Team Minions
+- **Kevalya Jain:** Project Lead & AI Logic
+- **Parth Kulkarni:** Frontend Architect
+- **Shreyas Kamble:** Geospatial & Maps Integration
+- **Krushna Nagtilak:** Database & Backend Flow
